@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currentlty looking for a job<br>I am a Devops Engineer<br>I study ABCD
+I am currentlty looking for a job<br>I am a Devops Engineer<br>I study at UPES 
 
 
 # 💻 Tech Stack:
