@@ -1,5 +1,7 @@
 # 💫 About Me:
-I am currentlty looking for a job<br>I am a Devops Engineer<br>I study at UPES 
+I'm currently working as an Executive Data Analyst at Flipkart, applying data and analytics skills day-to-day while continuing to build toward Backend, DevOps, and Cloud Engineering roles.<br>
+DevSecOps enthusiast — I previously interned at Xebia building production CI/CD pipelines and Kubernetes infrastructure.<br>
+B.Tech Computer Science graduate, UPES.
 
 
 # 💻 Tech Stack:
